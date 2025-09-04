@@ -48,3 +48,8 @@ Join our community of developers creating universal apps.
 
 - [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
 - [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+
+  ##What's next?
+  - Configure Role Based Access from firebase and edit AuthScreen.tsx and AuthService.tsx accordingly
+  - Write test cases to check if Role Based Access is working properly
+  - (Maybe) Implement Signup with Google
