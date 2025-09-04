@@ -8,15 +8,22 @@
     "scheme": "dreambowl",
     "userInterfaceStyle": "automatic",
     "newArchEnabled": true,
+    "platforms": ["ios", "android"],
     "ios": {
-      "supportsTablet": true
+      "supportsTablet": true,
+      "bundleIdentifier": "net.dreambowl.backend",
+      "googleServicesFile": "./GoogleService-Info.plist"
+    
     },
     "android": {
       "adaptiveIcon": {
         "foregroundImage": "./assets/images/adaptive-icon.png",
         "backgroundColor": "#ffffff"
       },
-      "edgeToEdgeEnabled": true
+      "edgeToEdgeEnabled": true,
+      "package": "net.dreambowl.backend",
+      "googleServicesFile": "./google-services.json"
+    
     },
     "web": {
       "bundler": "metro",

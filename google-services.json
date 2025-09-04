@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "40967603449",
+    "firebase_url": "https://dreambowl-50fdb-default-rtdb.firebaseio.com",
+    "project_id": "dreambowl-50fdb",
+    "storage_bucket": "dreambowl-50fdb.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:40967603449:android:b6a966deef3770f7124e28",
+        "android_client_info": {
+          "package_name": "net.dreambowl.backend"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDiCViL3qodQOqV1Pn86KCbOSPny-8B27E"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
